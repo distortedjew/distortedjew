@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <!-- Da richiedere ad Apple (developer.apple.com/contact/carplay). Senza di esso CarPlay non mostra l'app.
+       Il tipo di entitlement determina cosa è permesso: l'audio è il più semplice da ottenere. -->
+  <key>com.apple.developer.carplay-audio</key><true/>
+</dict></plist>

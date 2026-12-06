@@ -1,0 +1,19 @@
+name: CarVideo
+options:
+  bundleIdPrefix: com.example
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  CarVideo:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    info:
+      path: Sources/App/Info.plist
+    entitlements:
+      path: Sources/App/CarVideo.entitlements
+    settings:
+      base:
+        SWIFT_VERSION: "5.9"
+        PRODUCT_BUNDLE_IDENTIFIER: com.example.carvideo
+        YOUTUBE_API_KEY: ""   # chiave YouTube Data API v3 (Google Cloud Console)
